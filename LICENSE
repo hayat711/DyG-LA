@@ -1,0 +1,46 @@
+MIT License
+
+Copyright (c) 2026 Hayatullah Hassanpour
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+THIRD-PARTY CODE
+
+The MIT licence above covers our own contributions, principally models/DyGLA.py
+and the experiment drivers (run_ablation.py, reproduce.py,
+benchmark_efficiency.py).
+
+This repository also adapts and redistributes code from:
+
+  * DyGLib — https://github.com/yule-BUAA/DyGLib — MIT License,
+    Copyright (c) 2023 Yu Le. The benchmark harness, data loaders, evaluation
+    protocol and most baseline implementations originate here. The full MIT
+    notice is reproduced in THIRD_PARTY_NOTICES.md as those terms require.
+
+  * DyG-Mamba — https://github.com/Clearloveyuan/DyG-Mamba — no licence is
+    specified by the upstream authors. This affects models/DyGMamba.py and
+    models/mamba_simple.py only; see THIRD_PARTY_NOTICES.md.
+
+  * Temporal Graph Benchmark — https://tgb.complexdatalab.com — datasets and
+    evaluation code are obtained via the py-tgb package under their own terms
+    and are not redistributed here.
+
+See THIRD_PARTY_NOTICES.md for complete attribution.
